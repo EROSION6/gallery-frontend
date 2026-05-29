@@ -27,7 +27,7 @@ export default function Home() {
 			<ExploreSection />
 			<ContactSection />
 			<Footer />
-			{/* <Auth initialOpen={!isOpenModal} /> */}
+			{/* <Auth initialOpen={!isOpenModal} /> */}/
 		</div>
 	)
 }
